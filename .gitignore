@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+
+data/
+datasets/
+
+*.csv
+*.parquet
+*.pkl
+*.joblib
+*.h5
+
+.ipynb_checkpoints/
+
+# Large notebook outputs
+*.ipynb
